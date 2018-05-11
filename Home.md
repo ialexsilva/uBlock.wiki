@@ -41,7 +41,7 @@
         - [Visão geral do mecanismo de filtragem de rede do uBlock: detalhes](https://github.com/gorhill/uBlock/wiki/Overview-of-uBlock's-network-filtering-engine:-details)
         - [O uBlock bloqueia anúncios ou apenas os oculta?](https://github.com/gorhill/uBlock/wiki/Does-uBlock-block-ads-or-just-hide-them%3F)
         - [O uBlock Origin não sobrecarrega o carregamento da página?](https://github.com/gorhill/uBlock/wiki/Doesn't-uBlock-Origin-add-overhead-to-page-load%3F)
-- [Ferramentas](https://github.com/gorhill/uBlock/wiki/Tools)
+- [Ferramentas](https://github.com/ialexsilva/uBlock/wiki/Ferramentas)
 - [Implantando o uBlock Origin](https://github.com/gorhill/uBlock/wiki/Deploying-uBlock-Origin)
 - [Solução de problemas](https://github.com/gorhill/uBlock/wiki/Troubleshooting)
     - [Programas conhecidos por ter desinstalado o uBlock Origin](https://github.com/gorhill/uBlock/wiki/Software-known-to-have-uninstalled-uBlock-Origin)
