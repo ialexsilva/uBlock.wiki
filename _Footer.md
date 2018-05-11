@@ -1,1 +1,1 @@
-`uBlock Origin - Um bloqueador eficiente para Chromium e Firefox. Rápido e leve. `
+uBlock Origin - Um bloqueador eficiente para Chromium e Firefox. Rápido e leve.
