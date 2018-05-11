@@ -1,4 +1,4 @@
-- [Registro de alterações](https://github.com/gorhill/uBlock/releases) / [Pre-fork: 0.9.3.0 - 0.2.0.0](https://github.com/chrisaljoudi/uBlock/releases) / [Pre-fork: 0.1.4.8 ou menor](https://github.com/gorhill/uBlock/wiki/Change-log)
+- [Registro de alterações](https://github.com/gorhill/uBlock/releases) / [Pre-fork: 0.9.3.0 - 0.2.0.0](https://github.com/chrisaljoudi/uBlock/releases) / [Pre-fork: 0.1.4.8 e menor](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [Permissões](https://github.com/gorhill/uBlock/wiki/Permissions)
     - [Eu posso confiar no uBlock?](https://github.com/gorhill/uBlock/wiki/Can-you-trust-uBlock%3F)
 - [Política de privacidade](https://github.com/ialexsilva/uBlock/wiki/Pol%C3%ADtica-de-privacidade)
