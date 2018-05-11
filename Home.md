@@ -6,7 +6,7 @@
 - Guias rápidos:
     - [A interface de usuário pop-up](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface)
         - [Os interruptores por site](https://github.com/gorhill/uBlock/wiki/Per-site-switches)
-    - [Painel de controle](https://github.com/gorhill/uBlock/wiki/Dashboard)
+    - [Painel de controle](https://github.com/ialexsilva/uBlock/wiki/Painel-de-controle)
         - Aba [_Configurações_](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings)
         - Aba [_Listas de filtros_](https://github.com/gorhill/uBlock/wiki/Dashboard:-3rd-party-filters)
             - [Listas de filtros da internet](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web)
