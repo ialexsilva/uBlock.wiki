@@ -33,7 +33,7 @@ Para referência, no gráfico acima o Adblock Plus + configurações padrões (o
 - _Malware domains_.
 
 > ***
->  <sub>Of interest: "enhanced" _Modo fácil_, which will set you somewhere between _Easy mode_  and _Medium mode_: [Benefits of blocking 3rd-party `iframe` tags](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)</sub>
+>  <sub>De interesse: Com o _Modo fácil_ "melhorado", você irá ficar entre o _Modo fácil_ e _Modo médio_ com: [Benefícios do bloqueio de `iframes` de terceiros](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)</sub>
 > ***
 
 **Modo médio** ([detalhes](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode)):
@@ -57,15 +57,15 @@ Para referência, no gráfico acima o Adblock Plus + configurações padrões (o
 
 ### Dados brutos
 
-The `3rd-party domains` section is _[3rd-party] [1st-party]_, and ordered by 3rd parties. This allows you to assess how much some specific 3rd-parties are able to create a profile of your browsing history. 
+A seção `domínios de terceiros` é _[Scripts de terceiros] [Scripts do domínio]_, e estão organizados por terceiros. Isso permite avaliar o quanto alguns domínios de terceiros podem criar um perfil do seu histórico de navegação.
 
-Notice that in medium mode, most 3rd parties are actually auxiliary domains which are related to the 1st-party, which means that actual profiling by 3rd parties has been foiled to a great extent. At this point, it's a matter of selectively blocking the remaining 3rd parties which might be deemed undesirable by a user (for example, blocking `gravatar.com`, `fonts.googleapis.com`, etc.)
+Observe que no Modo médio, a maioria dos scripts de terceiros, são na verdade, domínios auxiliares relacionados ao domínio primário, o que significa que a criação de um perfil por scripts de terceiros foi frustrada. Neste ponto, é uma questão de bloquear seletivamente os scripts de terceiros restantes que podem ser considerados indesejáveis por um usuário (por exemplo, bloqueando `gravatar.com`, `fonts.googleapis.com`, etc.)
 
-**Addendum 2017-12-29:** Note that this benchmark is rather dated, and since then many enhancements have been brought to uBO. For example, `googletagservices.com` was not blocked by default in _Easy mode_ back then, while it is now blocked and replaced with a neutered local scriptlet, to minimize probability of page breakage.
+**Adendo 29/12/2017:** Note que este benchmark é um pouco desatualizado, desde então, muitos aprimoramentos foram feitos para o uBlock. Por exemplo, naquela época `googletagservices.com` não era bloqueado por padrão no _Modo fácil_, mas agora ele é bloqueado e substituído por um script local, para minimizar a probabilidade de quebra de layout da página.
 
-Hard mode will actually ensure that profiling by 3rd parties is completely foiled, though at the expense of having to fix most web sites. For privacy-minded users, _medium mode_ seems to be the optimal approach.
+O Modo difícil irá garantir que a criação de perfis por terceiros seja completamente frustrada, embora pode custar a quebra do layout da maioria dos sites. Para usuários preocupados com a privacidade, o _Modo médio_ é a melhor opção.
 
-Browser was Chromium 64-bit, click-to-play enabled, 3rd-party cookies disallowed.
+Os testes foram feitos com o navegador Chromium de 64 bits com a configuração clique para ativar e os cookies de terceiros estavam bloqueados.
 
 - [Sem bloqueio](#no-blocking)
 - [Modo muito fácil](#very-easy-mode) ([diferença com o modo anterior](https://www.diffchecker.com/ktgyoc5r))
@@ -74,7 +74,7 @@ Browser was Chromium 64-bit, click-to-play enabled, 3rd-party cookies disallowed
 - [Modo difícil](#hard-mode) ([diferença com o modo anterior](https://www.diffchecker.com/9kq1nlh9))
 - [Parâmetros Sessbench](#sessbench-parameters)
 
-<sub>The _"diff with previous mode"_ link shows which 3rd-party domains have been blocked that were not blocked with the previous blocking mode. The newly blocked domains relative to previous blocking mode will appear in red in the left-hand column: each one of these red lines represents one foiled 3rd-party's opportunity to profile your browsing history.</sub>
+<sub>O link _"diferença com o modo anterior"_ mostra quais domínios de terceiros foram bloqueados e quais não foram bloqueados com o modo de bloqueio anterior. Os domínios bloqueados recentemente em comparação ao modo de bloqueio anterior aparecerão em vermelho na coluna à esquerda: cada uma dessas linhas vermelhas representa a tentativa frustrada de um domínio de terceiro de criar um perfil do seu histórico de navegação.</sub>
 
 #### Sem bloqueio
 
