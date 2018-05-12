@@ -26,7 +26,7 @@
         - [Modo difícil](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-hard-mode)
         - [Modo pesadelo](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-nightmare-mode)
     - [Selecionador de elementos](https://github.com/gorhill/uBlock/wiki/Element-picker)
-    - [Elemento zapper](https://github.com/gorhill/uBlock/wiki/Element-zapper)
+    - [Exclusão de elemento](https://github.com/gorhill/uBlock/wiki/Element-zapper)
     - [Bloqueio estrito](https://github.com/gorhill/uBlock/wiki/Strict-blocking)
         - [Riscos badware](https://github.com/gorhill/uBlock/wiki/Badware-risks)
     - [O registro de eventos](https://github.com/gorhill/uBlock/wiki/The-logger)
