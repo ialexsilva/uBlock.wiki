@@ -1,4 +1,4 @@
-[Voltar para _Modo de bloqueio_](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
+[Voltar para _Modo de bloqueio_](https://github.com/ialexsilva/uBlock/wiki/Modo-de-bloqueio)
 
 ***
 
