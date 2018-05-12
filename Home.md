@@ -18,7 +18,7 @@
             - [Como colocar um site na lista branca](https://github.com/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
         - [Configurações: importando/exportando para armazenamento na nuvem](https://github.com/gorhill/uBlock/wiki/Cloud-storage)
     - [Modo de bloqueio](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
-        - [Modo muito fácil](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-very-easy-mode)
+        - [Modo muito fácil](https://github.com/ialexsilva/uBlock/wiki/Modo-de-bloqueio:-muito-f%C3%A1cil)
         - [Modo fácil](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-easy-mode) (padrão)
             - [Modo fácil + segurança/privacidade aprimoradas](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)
             - [Modo fácil + privacidade](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-to-easily-reduce-privacy-exposure)
