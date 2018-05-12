@@ -33,7 +33,7 @@ Para referência, no gráfico acima o Adblock Plus + configurações padrões (o
 - _Malware domains_.
 
 > ***
->  <sub>De interesse: Com o _Modo fácil_ "melhorado", você irá ficar entre o _Modo fácil_ e _Modo médio_ com: [Benefícios do bloqueio de `iframes` de terceiros](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)</sub>
+>  <sub>De interesse: Com o _Modo fácil_ "melhorado", você irá ficar entre o _Modo fácil_ e _Modo médio_: [Benefícios do bloqueio de `iframes` de terceiros](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)</sub>
 > ***
 
 **Modo médio** ([detalhes](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode)):
