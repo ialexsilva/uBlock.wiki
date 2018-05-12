@@ -1,4 +1,4 @@
-[Voltar para Home da Wiki](https://github.com/gorhill/ialexsilva/wiki)
+[Voltar para Home da Wiki](https://github.com/ialexsilva/uBlock/wiki)
 
 ***
 
