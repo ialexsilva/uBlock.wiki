@@ -4154,13 +4154,13 @@ Domínios de terceiros:
 
 #### Modo difícil
 
-    URLs visitadas:                       83
-    Domínios (terceiros / todos):          84 / 167
-    Hosts (terceiros / todos):            182 / 394
-    Scripts (terceiros / todos):          369 / 746
-    Cookies de saída (terceiros / todos): 6 / 126
-    Solicitações de rede (terceiros / todos):     2,324 / 5,191
-    Largura de banda:                          149,129,401 bytes
+    URLs visitadas:                           83
+    Domínios (terceiros / todos):             84 / 167
+    Hosts (terceiros / todos):                182 / 394
+    Scripts (terceiros / todos):              369 / 746
+    Cookies de saída (terceiros / todos):     6 / 126
+    Solicitações de rede (terceiros / todos): 2,324 / 5,191
+    Largura de banda:                         149,129,401 bytes
 
 Domínios de terceiros:
 
