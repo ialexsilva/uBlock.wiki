@@ -13,7 +13,7 @@ Realmente, esse recurso já está presente nas ferramentas do desenvolvedor de t
 Além disso, dependendo do elemento que você está apagando, o modo de exclusão de elemento também tentará detectar e lidar com essas páginas impedindo de percorrer todo o conteúdo.
 
 Depois que você entrar no "modo de exclusão de elemento":
-- Apontar e clicar irá remover o elemento da página e sairá do modo de exclusão de elemento;
+- Apontando e clicando irá remover o elemento da página e sairá do modo de exclusão de elemento;
     - Apertando a tecla <kbd>Shift</kbd> enquanto clica, não sairá do modo de exclusão de elemento;
 - Apontando em um elemento da página e pressionar a tecla <kbd>Delete</kbd> irá remove-lo sem sair do modo de exclusão de elemento;
 - Apertar a tecla <kbd>Esc</kbd> sairá do modo de exclusão de elemento.
