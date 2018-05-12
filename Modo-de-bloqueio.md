@@ -42,8 +42,8 @@ Para referência, no gráfico acima o Adblock Plus + configurações padrões (o
 - Scripts de terceiros = bloqueado globalmente.
 - Frames de terceiros = bloqueado globalmente.
 - Conjunto mínimo de regras para garantir que as páginas sejam renderizadas corretamente.
-- Don't feel like fiddling too much to unbreak a site?
-    - A local `noop` rule (gray) on the `3rd-party scripts` and `3rd-party frames` cells will downgrade you to easy, default blocking mode above.
+- Não está com vontade de mexer muito para desfazer o layout quebrado de um site?
+    - Um regra local `noop` (cinza) em `scripts de terceiros` e nos `frames de terceiros` irão fazer um downgrade para o modo fácil, o modo de bloqueio padrão acima.
 
 **Modo difícil** ([detalhes](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-hard-mode)):
 - Configurações padrões do uBlock.
@@ -52,8 +52,8 @@ Para referência, no gráfico acima o Adblock Plus + configurações padrões (o
 - Frames de terceiros = bloqueado globalmente.
 - Terceiros = bloqueado globalmente.
 - Conjunto mínimo de regras para garantir que as páginas sejam renderizadas corretamente.
-- Don't feel like fiddling too much to unbreak a site?
-    - One local `noop` rule (gray) on the `3rd-party` cell will "downgrade" you to medium mode above.
+- Não está com vontade de mexer muito para desfazer o layout quebrado de um site?
+    - Um regra local `noop` (cinza) em `terceiros` irão fazer um downgrade para o modo médio.
 
 ### Dados brutos
 
