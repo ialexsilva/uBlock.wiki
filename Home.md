@@ -24,7 +24,7 @@
             - [Modo fácil + privacidade](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-to-easily-reduce-privacy-exposure)
         - [Modo médio](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode) (ideal para usuários avançados)
         - [Modo difícil](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-hard-mode)
-        - [Modo pesadelo](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-nightmare-mode)
+        - [Modo pesadelo](https://github.com/ialexsilva/uBlock/wiki/Modo-de-bloqueio:-pesadelo)
     - [Selecionador de elementos](https://github.com/gorhill/uBlock/wiki/Element-picker)
     - [Modo de exclusão de elemento](https://github.com/ialexsilva/uBlock/wiki/Modo-de-exclus%C3%A3o-de-elemento)
     - [Bloqueio estrito](https://github.com/gorhill/uBlock/wiki/Strict-blocking)
