@@ -53,7 +53,7 @@
 - Tópicos não ordenados: <details><summary>expandir</summary>
     - [Material de privacidade](https://github.com/gorhill/uBlock/wiki/Privacy-stuff)
     - [Truques e dicas](https://github.com/gorhill/uBlock/wiki/Tips-and-tricks-waterfall)
-    - [Como Fazer ...](https://github.com/gorhill/uBlock/wiki/How-to-...)
+    - [Como Fazer...](https://github.com/gorhill/uBlock/wiki/How-to-...)
     - [Consumo de memória: o que acontece dentro do uBlock após a instalação?](https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation)
     - [uBlock vs. ABP: eficiência comparada](https://github.com/gorhill/uBlock/wiki/uBlock-vs.-ABP:-efficiency-compared)
     - [Uso de memória própria: benchmarks ao longo do tempo](https://github.com/gorhill/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
